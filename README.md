@@ -9,25 +9,27 @@
 </p>
 
 <p align="center">
+  Build a developer social graph from GitHub PR history. Identifies domain experts, detects team clusters, and generates interactive visualizations of how your engineering organization collaborates -- all from data already in your GitHub repos.
+</p>
+
+<p align="center">
   <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=engineering_social_graph"><strong>Docs</strong></a> ·
   <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=engineering_social_graph"><strong>API</strong></a> ·
   <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=engineering_social_graph"><strong>Changelog</strong></a> ·
   <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=engineering_social_graph"><strong>Unblocked</strong></a>
 </p>
 
----
-
 <!-- Badges -->
 <!-- [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) -->
 <!-- [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/) -->
 <!-- [![Tests](https://img.shields.io/github/actions/workflow/status/unblocked-aie/engineering-social-graph/tests.yml?label=tests)](https://github.com/unblocked-aie/engineering-social-graph/actions) -->
 
-Build a developer social graph from GitHub PR history. Identifies domain experts, detects team clusters, and generates interactive visualizations of how your engineering organization collaborates -- all from data already in your GitHub repos.
-
 <p align="center">
   <img src="https://img.shields.io/badge/python-3.11%2B-blue" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License">
 </p>
+
+---
 
 ## Features
 
